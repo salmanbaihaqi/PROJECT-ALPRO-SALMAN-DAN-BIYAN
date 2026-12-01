@@ -1,0 +1,11 @@
+ID_Soal,Kategori_Saluran,Tipe_Perhitungan,Debit_Q_m3s,Kedalaman_yn_m,Lebar_b_m,Kemiringan_Tebing_z,Diameter_Pipa_m,Kemiringan_S0,Manning_n,Strickler_ks,Chezy_C,Deskripsi_Tugas
+SOAL-01,Trapesium Tidak Efisien,hitung_yn,10.0,0.0,4.0,1.0,0.0,0.0004,0.025,40.0,41.17,Drainase Perkotaan
+SOAL-02,Segiempat Tidak Efisien,hitung_yn,15.0,0.0,2.0,0.0,0.0,0.015,0.015,66.67,60.0,Saluran Curam Terjal
+SOAL-03,Trapesium Efisien,desain_efisien,8.5,0.0,0.0,0.57735,0.0,0.0038,0.018,55.56,52.0,Saluran Irigasi Utama
+SOAL-04,Lingkaran Tidak Efisien,hitung_yn,0.35,0.0,0.0,0.0,1.5,0.0001,0.02,50.0,45.0,Pipa Gorong-gorong
+SOAL-05,Segiempat Efisien,desain_efisien,12.0,0.0,0.0,0.0,0.0,0.0008,0.02,50.0,48.0,Saluran Pembuang Sekunder
+SOAL-06,Trapesium Tidak Efisien,hitung_yn,20.0,0.0,3.0,1.5,0.0,0.025,0.013,76.92,70.0,Saluran Spillway Pelimpah
+SOAL-07,Segiempat Tidak Efisien,hitung_q,1.85,0.8,5.0,0.0,0.0,0.0002,0.03,33.33,35.0,Saluran Tanah Berrumput
+SOAL-08,Trapesium Tidak Efisien,hitung_yn,5.0,0.0,1.5,1.0,0.0,0.0075,0.017,58.82,54.0,Saluran Transisi Lereng Bukit
+SOAL-09,Lingkaran Tidak Efisien,hitung_yn,2.5,0.0,0.0,0.0,1.2,0.018,0.012,83.33,72.0,Pipa Drainase Kemiringan Tinggi
+SOAL-10,Trapesium Efisien,desain_efisien,18.0,0.0,0.0,0.57735,0.0,0.0005,0.022,45.45,43.0,Kanal Induk Irigasi
