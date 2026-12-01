@@ -2,6 +2,7 @@ import os
 import math
 import random
 import pandas as pd
+import streamlit as st
 
 
 def hitung_koefisien_korelasi(n=0.0, ks=0.0, C=0.0, R=1.0):
